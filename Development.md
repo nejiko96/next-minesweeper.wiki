@@ -47,9 +47,7 @@ Creating a new Next.js app in /Users/haruko/workspace/next-minesweeper.
    ```
    ```
    npm install
-   ```
-   or
-   ```
+   # or
    yarn
    ```
 
@@ -59,9 +57,7 @@ Creating a new Next.js app in /Users/haruko/workspace/next-minesweeper.
 
    ```
    npm run dev
-   ```
-   or
-   ```
+   # or
    yarn dev
    ```
 
@@ -78,9 +74,7 @@ Creating a new Next.js app in /Users/haruko/workspace/next-minesweeper.
 
    ```
    npm run build
-   ```
-   or
-   ```
+   # or
    yarn build
    ```
 
@@ -124,9 +118,7 @@ Creating a new Next.js app in /Users/haruko/workspace/next-minesweeper.
 
    ```
    npm install --save-dev prettier eslint-config-prettier
-   ```
-   or
-   ```
+   # or
    yarn add --dev prettier eslint-config-prettier
    ```
 
@@ -182,9 +174,7 @@ Creating a new Next.js app in /Users/haruko/workspace/next-minesweeper.
 
      ```
      npm install --save-dev eslint-plugin-tailwindcss
-     ```
-     or
-     ```
+     # or
      yarn add --dev eslint-plugin-tailwindcss
      ```
 

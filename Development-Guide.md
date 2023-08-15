@@ -24,13 +24,12 @@ Need to install the following packages:
   create-next-app@13.4.9
 Ok to proceed? (y) y
 ✔ What is your project named? … next-minesweeper
-✔ Would you like to use TypeScript? … No / Yes
-✔ Would you like to use ESLint? … No / Yes
-✔ Would you like to use Tailwind CSS? … No / Yes
-✔ Would you like to use `src/` directory? … No / Yes
-✔ Would you like to use App Router? (recommended) … No / Yes
-✔ Would you like to customize the default import alias? … No / Yes
-Creating a new Next.js app in /Users/haruko/workspace/next-minesweeper.
+✔ Would you like to use TypeScript? … Yes
+✔ Would you like to use ESLint? … Yes
+✔ Would you like to use Tailwind CSS? … Yes
+✔ Would you like to use `src/` directory? … Yes
+✔ Would you like to use App Router? (recommended) … Yes
+✔ Would you like to customize the default import alias? … Yes
 ```
 
 ## 既存プロジェクトの開発環境初期化

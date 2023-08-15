@@ -121,6 +121,7 @@ Ok to proceed? (y) y
    yarn add --dev prettier eslint-config-prettier
    ```
 
+<!--
 1. `.prettierrc.json` を作成
 
    ```
@@ -129,6 +130,18 @@ Ok to proceed? (y) y
    "tabWidth": 2,
    "singleQuote": true,
    "semi": false
+   }
+   ```
+-->
+
+1. `package.json` に設定追加
+
+   ```
+   "prettier": {
+     "printWidth": 80,
+     "tabWidth": 2,
+     "singleQuote": true,
+     "semi": false
    }
    ```
 

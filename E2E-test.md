@@ -47,7 +47,7 @@
 
 1.  テストの追加・実行
 
-    - [cypress/e2e/cat.cy.js](cypress/e2e/cat.cy.js)
+    - [cypress/e2e/cat.cy.js](https://github.com/nejiko96/next-minesweeper/blob/main/cypress/e2e/cat.cy.js)
 
     - 先ほどの「Start E2E Testing in Chrome」で開いたブラウザ上で
       テストが実行できるようになっている
@@ -82,4 +82,4 @@
     - Next.jsアプリにCypress+GitHub ActionsなCIを追加する  
       https://qiita.com/eyuta/items/341294c4b8d058fb9024
 
-    - [.github/workflows/e2e.yml](.github/workflows/e2e.yml) を追加
+    - [.github/workflows/e2e.yml](https://github.com/nejiko96/next-minesweeper/blob/main/.github/workflows/e2e.yml) を追加

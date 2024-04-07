@@ -5,20 +5,20 @@
 1. Node.js のインストール  
    https://nodejs.org/ja/
 
-   ```
+   ```bash
    node --version
    npm install -g npm
    npm --version
    ```
-2. Yarn のインストール
-   ```
-   npm install -g yarn
-   yarn --version
+
+2. Corepack有効化
+   ```bash
+   corepack enable
    ```
 
 ## 新規プロジェクト作成
 
-```
+```bash
 workspace % npx create-next-app@latest
 Need to install the following packages:
   create-next-app@13.4.9
@@ -36,15 +36,13 @@ Ok to proceed? (y) y
 
 1. リポジトリをクローン
 
-   ```
+   ```bash
    git clone https://github.com/nejiko96/next-minesweeper.git
    ```
 
 1. 依存パッケージの初期化
-   ```
+   ```bash
    cd next-minesweeper
-   ```
-   ```
    npm install
    # or
    yarn
@@ -54,7 +52,7 @@ Ok to proceed? (y) y
 
 1. アプリ起動
 
-   ```
+   ```bash
    npm run dev
    # or
    yarn dev
@@ -71,7 +69,7 @@ Ok to proceed? (y) y
 
 1. ビルド
 
-   ```
+   ```bash
    npm run build
    # or
    yarn build
@@ -98,10 +96,11 @@ Ok to proceed? (y) y
    1. エディタでソースを開くとコードチェックエラーが「問題」タブに出てくるようになる
 
    1. `.vscode/settings.json` に以下の設定をするとソース保存時に自動で修正される
-      ```
+      ```json
       {
         "editor.codeActionsOnSave": {
-          "source.fixAll.eslint": true,
+          "source.fixAll.eslint": "explicit",
+          "source.organizeImports": "explicit"
         }
       }
       ```
@@ -115,30 +114,18 @@ Ok to proceed? (y) y
    - prettier : Prettier本体
    - eslint-config-prettier : eslint のフォーマットルールを一部無効化する
 
-   ```
+   ```bash
    npm install --save-dev prettier eslint-config-prettier
    # or
    yarn add --dev prettier eslint-config-prettier
    ```
 
-<!--
+
 1. `.prettierrc.json` を作成
 
-   ```
+   ```json
    {
-   "printWidth": 120,
-   "tabWidth": 2,
-   "singleQuote": true,
-   "semi": false
-   }
-   ```
--->
-
-1. `package.json` に設定追加
-
-   ```
-   "prettier": {
-     "printWidth": 80,
+     "printWidth": 120,
      "tabWidth": 2,
      "singleQuote": true,
      "semi": false
@@ -147,7 +134,7 @@ Ok to proceed? (y) y
 
 1. `.eslintrc.json` の設定追加
 
-   ```
+   ```json
    {
      "extends": ["next/core-web-vitals", "prettier"]
    }
@@ -157,18 +144,13 @@ Ok to proceed? (y) y
 
 1. `.vscode/settings.json` の設定追加
 
-   ```
+   ```jsonc
    // ESLintのフォーマット機能を無効化
    "eslint.format.enable": false,
 
    // 保存時にPrettierによる整形を行う
    "editor.formatOnSave": true,
-   "[javascript][javascriptreact]": {
-     "editor.defaultFormatter": "esbenp.prettier-vscode"
-   },
-   "[typescript][typescriptreact]": {
-     "editor.defaultFormatter": "esbenp.prettier-vscode"
-   },
+   "editor.defaultFormatter": "esbenp.prettier-vscode",
    ```
 
 ### Tailwind CSS (CSS ライブラリ)
@@ -184,17 +166,25 @@ Ok to proceed? (y) y
      ずらずら並ぶのはそのまま
    - パッケージ追加
 
-     ```
+     ```bash
      npm install --save-dev eslint-plugin-tailwindcss
      # or
      yarn add --dev eslint-plugin-tailwindcss
      ```
 
    - eslintrc.json に設定追加
-     ```
+     ```json
      "extends": [
        "next/core-web-vitals",
        "prettier",
        "plugin:tailwindcss/recommended"
      ],
      ```
+
+1. `.vscode/settings.json` の設定追加
+
+   ```json
+   "files.associations": {
+     "*.css": "tailwindcss"
+   }
+   ```
